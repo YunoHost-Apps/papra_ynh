@@ -5,7 +5,7 @@ id = "papra"
 name = "Papra"
 description.en = "Document archiving platform"
 description.fr = "Plateforme d'archivage de documents"
-version = "26.7.0~ynh2"
+version = "26.7.1~ynh1"
 
 maintainers = ["otm33GH"]
 
@@ -61,8 +61,8 @@ ram.runtime = "500M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/papra-hq/papra/archive/refs/tags/@papra/app@26.7.0.tar.gz"
-    sha256 = "e380e3a3a17d5966a785b6a11810b71d63ec66388bf75b5e434508bd215d3be6"
+    url = "https://github.com/papra-hq/papra/archive/refs/tags/@papra/app@26.7.1.tar.gz"
+    sha256 = "98c600d944242839253ea05c9ab730b449a2052e5c8538236f5a339232b1835a"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
